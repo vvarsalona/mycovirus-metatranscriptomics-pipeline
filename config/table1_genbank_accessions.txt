@@ -1,0 +1,130 @@
+Total records: 129
+NC_139204.1          Botrytis cinerea victorivirus 2 isolate BCS8_DN1217, complete genome
+MN625247.3           Botrytis cinerea ssDNA virus 1 isolate BCS11_DN160, complete genome
+NC_076851.1          Botrytis cinerea fusarivirus 7 isolate BCS13_13, complete genome
+NC_076850.1          Botrytis cinerea fusarivirus 5 isolate BCS3_DN2128, complete genome
+NC_076849.1          Botrytis cinerea fusarivirus 4 isolate BCI12_DN9205, complete genome
+NC_076848.1          Botrytis cinerea fusarivirus 3 isolate BCS15_DN2871, complete genome
+NC_076847.1          Botrytis cinerea hypovirus 4 isolate BCS17_DN134, complete genome
+NC_076846.1          Botrytis cinerea hypovirus 2 isolate BCS3_DN9124, complete genome
+NC_076845.1          Botrytis cinerea negative-stranded RNA virus 5 isolate BCS15_DN100, complete genome
+NC_076844.1          Botrytis cinerea negative-stranded RNA virus 4 isolate BCS12_DN161, complete genome
+NC_076843.1          Botrytis cinerea negative-stranded RNA virus 3 isolate BCS11_19, complete genome
+NC_076840.1          Botrytis cinerea ourmia-like virus 17 isolate BCI2_DN5291, complete genome
+NC_076839.1          Botrytis cinerea ourmia-like virus 16 isolate BCS12_1, complete genome
+NC_076838.1          Botrytis cinerea ourmia-like virus 15 isolate BCS2_DN470, complete genome
+NC_076837.1          Botrytis cinerea ourmia-like virus 14 isolate BCS15_DN11704, complete genome
+NC_076836.1          Botrytis cinerea ourmia-like virus 13 isolate BCS2_15, complete genome
+NC_076835.1          Botrytis cinerea ourmia-like virus 12 isolate BCI10_DN3618, complete genome
+NC_076834.1          Botrytis cinerea ourmia-like virus 11 isolate BCI7_DN2190, complete genome
+NC_076833.1          Botrytis cinerea ourmia-like virus 10 isolate BCS1_DN3465, complete genome
+NC_076832.1          Botrytis cinerea ourmia-like virus 7 isolate BCS14_DN363, complete genome
+NC_076831.1          Botrytis cinerea ourmia-like virus 6 isolate BCS1_DN27, complete genome
+NC_076830.1          Botrytis cinerea ourmia-like virus 5 isolate BCI5_DN19, complete genome
+NC_076829.1          Botrytis cinerea ourmia-like virus 4 isolate BCI10_DN4356, complete genome
+NC_076828.1          Botrytis cinerea ourmia-like virus 3 isolate BCS8_TRINITY_DN11, complete genome
+NC_076827.1          Botrytis cinerea ourmia-like virus 2 isolate BCS12_DN83, complete genome
+NC_076826.1          Botrytis cinerea ourmia-like virus 1 isolate BCS12_DN83, complete genome
+NC_076491.1          Botrytis cinerea negative-stranded RNA virus 7 isolate BCS13_DN1 hypothetical protein (QKO
+MT711187.1           Botrytis cinerea binarnavirus 5 isolate BCS8_DN9735 segment 2 hypothetical protein gene, c
+MT711186.1           Botrytis cinerea binarnavirus 1 isolate BCI12_DN4441 segment 2 hypothetical protein gene, 
+MT711185.1           Botrytis cinerea binarnavirus 3 isolate BCS8_DN10205 segment 2 hypothetical protein gene, 
+MN617081.1           Botrytis cinerea bocivirus 1 isolate BCS14_DN413 segment 1, complete sequence
+MT119676.2           Botrytis cinerea binarnavirus 2 isolate BCS14_DN413 segment 2, complete sequence
+MN619796.1           Botrytis cinerea binarnavirus 2 isolate BCS14_DN413 segment 1, complete sequence
+MN617080.1           Botrytis cinerea bocivirus 1 isolate BCS14_DN413 segment 2, complete sequence
+MN617079.1           Botrytis cinerea bocivirus 1 isolate BCS14_DN413 segment 3, complete sequence
+MT119677.1           Botrytis cinerea mitovirus 1 isolate BCS1_DN4879 RNA-dependent RNA polymerase gene, comple
+MT119675.1           Pyricularia oryzae ourmia-like virus 2 isolate BCI6_DN4570 RNA-dependent RNA polymerase ge
+MT119674.1           Botrytis ourmia-like virus isolate BCS15_DN11430 RNA-dependent RNA polymerase gene, comple
+MN839451.1           Botrytis cinerea victorivirus 3-BCS16 isolate BCS16_DN5, complete genome
+MN839450.1           Botrytis cinerea victorivirus 3-BCS13 isolate BCS13_DN4062, complete genome
+MN839449.1           Botrytis cinerea victorivirus 3 isolate BCS9_DN1144, complete genome
+MN839448.1           Botrytis cinerea victorivirus 2-BCI8 isolate BCS8_DN1217, complete genome
+MN839447.1           Botrytis cinerea victorivirus 2 isolate BCS8_DN1217, complete genome
+MN839446.1           Botrytis cinerea victorivirus 3-BCS17 isolate BCS17_DN10534, complete genome
+MN839445.1           Botrytis cinerea victorivirus 2-BCS12 isolate BCS12_DN1502, complete genome
+MN839444.1           Botrytis cinerea victorivirus 2-BCS14 isolate BCS14_DN8324, complete genome
+MN839443.1           Botrytis cinerea endornavirus 3 isolate BCI11_DN9384 polyprotein gene, complete cds
+MT157414.1           Botrytis cinerea hypovirus 5 isolate BCI10_DN5057 RNA-dependent RNA polymerase gene, compl
+MT157413.1           Botrytis cinerea negative-stranded RNA virus 7 isolate BCS13_DN1 hypothetical protein, RNA
+MT157412.1           Botrytis cinerea negative-stranded RNA virus 7 isolate BCI7_Contig4 hypothetical protein, 
+MT157411.1           Botrytis cinerea negative stranded RNA virus 11 isolate BCS17_DN1732 RNA-dependent RNA pol
+MT157410.1           Botrytis cinerea negative stranded RNA virus 10 isolate BCS9_DN4026 RNA-dependent RNA poly
+MT157409.1           Botrytis cinerea negative stranded RNA virus 9 isolate BCS8_DN5169 RNA-dependent RNA polym
+MT157408.1           Botrytis cinerea negative stranded RNA virus 8 isolate BCS16_DN284 RNA-dependent RNA polym
+MT157407.1           Botrytis cinerea orthobunya-like virus 1 isolate BCI5_DN26 RNA-dependent RNA polymerase ge
+MT230952.1           Sclerotinia sclerotiorum umbra-like virus 3 isolate BCS17_DN25 RNA-dependent RNA polymeras
+MT230951.1           Sclerotinia sclerotiorum umbra-like virus 2 isolate BCS2_DN3109 RNA-dependent RNA polymera
+MT089704.1           Botrytis cinerea mitovirus 9 isolate BCS1_DN2958 RNA-dependent RNA polymerase gene, comple
+MN625248.1           Botrytis cinerea flexivirus 1 isolate BCI5_11, complete genome
+MN605482.1           Botrytis cinerea ourmia-like virus 16 isolate BCS12_1, complete genome
+MN605475.1           Botrytis cinerea ourmia-like virus 9 isolate BCI10_DN8574, complete genome
+MN605473.1           Botrytis cinerea ourmia-like virus 7 isolate BCS14_DN363, complete genome
+MN627275.1           Botrytis cinerea botybirnavirus 2 isolate BCS17_DN61 segment RNA2, complete sequence
+MN627274.1           Botrytis cinerea botybirnavirus 2 isolate BCS17_DN61 segment RNA1, complete sequence
+MN625251.1           Botrytis cinerea umbra-like virus 1 isolate BCS1_DN12780, complete genome
+MN625250.1           Botrytis cinerea alpha-like virus 1 isolate BCI2_12, complete genome
+MN625249.1           Botrytis cinerea deltaflexivirus 1 isolate BCS16_DN4173, complete genome
+MN619799.1           Botrytis cinerea binarnavirus 5 isolate BCS8_DN967 segment 1, complete sequence
+MN619798.1           Botrytis cinerea narnavirus 4 isolate BCS1_DN5229, complete genome
+MN619797.1           Botrytis cinerea binarnavirus 3 isolate BCS8_DN5048 segment 1, complete sequence
+MN619795.1           Botrytis cinerea binarnavirus 1 isolate BCI12_DN4441 segment 1, complete sequence
+MN617766.1           Botrytis cinerea fusarivirus 7 isolate BCS13_13, complete genome
+MN617765.1           Botrytis cinerea fusarivirus 6 isolate BCS8_DN9299, complete genome
+MN617764.1           Botrytis cinerea fusarivirus 5 isolate BCS3_DN2128, complete genome
+MN617763.1           Botrytis cinerea fusarivirus 4 isolate BCI12_DN9205, complete genome
+MN617762.1           Botrytis cinerea fusarivirus 3 isolate BCS15_DN2871, complete genome
+MN617758.1           Botrytis cinerea endornavirus 2 isolate BCI1_DN2153, complete genome
+MN617757.1           Botrytis cinerea mycovirus 5 isolate BCI6_Contig7 segment RNA1, complete sequence
+MN617756.1           Botrytis cinerea mycovirus 5 isolate BCI6_DN3037 segment RNA2, complete sequence
+MN617755.1           Botrytis cinerea mycovirus 5 isolate BCI7_DN6668 segment RNA2, complete sequence
+MN617171.1           Botrytis cinerea hypovirus 4 isolate BCS17_DN134, complete genome
+MN617170.1           Botrytis cinerea hypovirus 3 isolate BCI1_3, complete genome
+MN617169.1           Botrytis cinerea hypovirus 2 isolate BCS3_DN9124, complete genome
+MN617168.1           Botrytis cinerea mitovirus 7 isolate BCI5_DN3722, complete genome
+MN617167.1           Botrytis cinerea mitovirus 5 isolate BCS17_DN132, complete genome
+MN617166.1           Botrytis cinerea mitovirus 3 isolate BCS16_12, complete genome
+MN617165.1           Botrytis cinerea mitovirus 2 isolate BCS8_13, complete genome
+MN617152.1           Botrytis cinerea negative-stranded RNA virus 5 isolate BCS15_DN100, complete genome
+MN617151.1           Botrytis cinerea negative-stranded RNA virus 4 isolate BCS12_DN161, complete genome
+MN617150.1           Botrytis cinerea negative-stranded RNA virus 3 isolate BCS11_19, complete genome
+MN617149.1           Botrytis cinerea negative-stranded RNA virus 2 isolate BCS16_DN9775, complete genome
+MN617082.1           Botrytis cinerea negative-stranded RNA virus 6 isolate BCI11_DN2250, complete genome
+MN617078.1           Botrytis cinerea orthobunya-like virus 1 isolate BCI9_DN4209, complete genome
+MN617038.1           Botrytis cinerea victorivirus 2 isolate BCS11_DN2674, complete genome
+MN617037.1           Botrytis cinerea victorivirus 2-BCS9 isolate BCS9_DN1144, complete genome
+MN617032.1           Botrytis cinerea mycovirus 3 isolate BCS4_DN4111 segment RNA2, complete sequence
+MN617031.1           Botrytis cinerea mycovirus 3 isolate BCS6_DN7828 segment RNA1, complete sequence
+MN605483.1           Botrytis cinerea ourmia-like virus 17 isolate BCI2_DN5291, complete genome
+MN605481.1           Botrytis cinerea ourmia-like virus 15 isolate BCS2_DN470, complete genome
+MN605480.1           Botrytis cinerea ourmia-like virus 14 isolate BCS15_DN11704, complete genome
+MN605479.1           Botrytis cinerea ourmia-like virus 13 isolate BCS2_15, complete genome
+MN605478.1           Botrytis cinerea ourmia-like virus 12 isolate BCI10_DN3618, complete genome
+MN605477.1           Botrytis cinerea ourmia-like virus 11 isolate BCI7_DN2190, complete genome
+MN605476.1           Botrytis cinerea ourmia-like virus 10 isolate BCS1_DN3465, complete genome
+MN605474.1           Botrytis cinerea ourmia-like virus 8 isolate BCS3_DN27, complete genome
+MN605472.1           Botrytis cinerea ourmia-like virus 6 isolate BCS1_DN27, complete genome
+MN605471.1           Botrytis cinerea ourmia-like virus 5 isolate BCI5_DN19, complete genome
+MN605470.1           Botrytis cinerea ourmia-like virus 4 isolate BCI10_DN4356, complete genome
+MN605469.1           Botrytis cinerea ourmia-like virus 3 isolate BCS8_TRINITY_DN11, complete genome
+MN605468.1           Botrytis cinerea ourmia-like virus 2 isolate BCS12_DN83, complete genome
+MN605467.1           Botrytis cinerea ourmia-like virus 1 isolate BCS12_DN83, complete genome
+MN954874.1           Sclerotinia sclerotiorum deltaflexivirus 2 isolate BCS1_DN9681, complete genome
+MN954878.1           Botrytis cinerea negative-stranded RNA virus 7 isolate BCI2_7, complete genome
+MN954877.1           Sclerotinia sclerotiorum mitovirus 4 isolate BCS16_24, complete genome
+MN954876.1           Sclerotinia sclerotiorum mitovirus 3 isolate BCI2_DN28, complete genome
+MN954875.1           Botrytis cinerea mitovirus 4 isolate BCS16_23, complete genome
+MN954873.1           Botrytis cinerea mycotymovirus 1 isolate BCS15_DN310, complete genome
+MN954886.1           Botrytis cinerea mycovirus 4 isolate BCS14_DN1846 segment RNA1, complete sequence
+MN954885.1           Botrytis cinerea mycovirus 4 isolate BCS14_CONTIG45 segment RNA3, complete sequence
+MN954884.1           Botrytis cinerea partitivirus 3 isolate BCS4_DN10017 segment RNA1, complete sequence
+MN954883.1           Botrytis cinerea partitivirus 3 isolate BCS4_DN5031 segment RNA2, complete sequence
+MN954882.1           Botryotinia fuckeliana partitivirus 1 isolate BCI12_DN10399 segment RNA2, complete sequenc
+MN954881.1           Botryotinia fuckeliana partitivirus 1 isolate BCS3_DN4616 segment RNA1, complete sequence
+MN954880.1           Botrytis porri botybirnavirus 1 isolate BCS16_DN64 segment RNA2, complete sequence
+MN954879.1           Botrytis porri botybirnavirus 1 isolate BCS16_DN64 segment RNA1, complete sequence
+MN617035.1           Botrytis cinerea mycovirus 4 isolate BCS13_DN3888 segment RNA4, complete sequence
+MN617034.1           Botrytis cinerea mycovirus 4 isolate BCS14_DN1605 segment RNA2, complete sequence
+MN625253.1           Botrytis cinerea mitovirus 8 isolate BCS17_DN76 RNA-dependent RNA polymerase gene, complet
+MN625252.1           Botrytis cinerea mitovirus 6 isolate BCI1_DN10328 RNA-dependent RNA polymerase gene, compl
